@@ -1,0 +1,23 @@
+class Teacher:
+    def __init__(self,name,course):
+        self.__name = name
+        self.__course = course
+
+   #getter
+    def get_namecourse(self):
+      return self.__name
+
+
+   #setter
+    def set_namecourse(self,name):
+        self.__name = name
+
+
+s = Teacher("Radh,math",30)
+
+print(s.get_namecourse())
+
+s.set_namecourse("Radh,math")
+
+print(s.get_namecourse())
+        
