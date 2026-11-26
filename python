@@ -1,0 +1,17 @@
+class person():
+    def name(self):
+        print("rutuja")
+
+class Student(person):
+    def college(self):
+        print("matoshri clg")
+
+class result(Student):
+    def mark(self):
+        print("mark :86")
+
+obj = result()
+
+obj.name()
+obj.college()
+obj.mark()
